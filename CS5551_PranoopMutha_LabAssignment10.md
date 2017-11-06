@@ -86,7 +86,24 @@ Below are the screen shots for the same!!!
 
 <img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment10/blob/master/Documentation/deployment%202.png">
 
+**Deployed Successfully**
 <img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment10/blob/master/Documentation/deployment%203.png">
+
+Once, we have successful deployment to heroku, we open heroku.com and sign in and then we find our personalized link. From the above command prompt screen shot, you can see that ,my link is **salty-dawn-24706.git**
+
+<img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment10/blob/master/Documentation/Heroku%20App.png">
+
+**Output after deployment:**
+<img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment10/blob/master/Documentation/heroku%20app%20deployed.png">
+
+Heroku Link: (https://salty-dawn-24706.herokuapp.com/)
+
+Android Wear Source Code Link:()
+
+Heroku Deployment Source Code Link: ()
+
+
+
 
 
 
