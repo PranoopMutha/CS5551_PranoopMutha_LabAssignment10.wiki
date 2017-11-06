@@ -27,7 +27,7 @@ I have used the Google Knowledge Services Rest Application in this assignment.
 ***
 
 Android Wear Application:
-This page is generally a knowledge graph search page for the user to enter the text we wants to search and the results,once he clicks on the 'GKS SEARCH' button. This uses Google's Knowledge Graph Search API to display list of all entities matched with the parameter specified in the search parameter by the user.
+<p> This page is generally a knowledge graph search page for the user to enter the text we wants to search and the results,once he clicks on the 'GKS SEARCH' button. This uses Google's Knowledge Graph Search API to display list of all entities matched with the parameter specified in the search parameter by the user. </p>
 
 <img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment10/blob/master/Documentation/search%20text%201.png">
 
@@ -41,8 +41,14 @@ For the second example, I have entered Mr. Donald Trump, the current president o
 
 <img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment10/blob/master/Documentation/results%202.png">
 
-## `Web Application:`
-`Web Application for Home Page:`
+***
+***
+
+**Heroku Deployment:**
+***
+
+<p> Heroku is a cloud platform as a service (PaaS) supporting several programming languages that is used as a web application deployment model. Heroku, one of the first cloud platforms, has been in development since June 2007, when it supported only the Ruby programming language, but now supports Java, Node.js, Scala, Clojure, Python, PHP, and Go. For this reason, Heroku is said to be a polyglot platform as it lets the developer build, run and scale applications in a similar manner across all the languages.</p>
+
 
 
 
