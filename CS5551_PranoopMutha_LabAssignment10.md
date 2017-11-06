@@ -33,7 +33,7 @@ This page is generally a knowledge graph search page for the user to enter the t
 For the first example, I have entered Mahesh Babu, one of the celebrities in movie industry in India. It displays the results as his wife name and as actor. So it gives the results in the below way:
 <img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment10/blob/master/Documentation/results%201.png">
 
-## > Example 2:
+## `Example 2:`
 For the second example, I have entered Mr. Donald Trump, the current president of U.S.A . It displays the results as his 45th president and one of the latest campaigns. So it gives the results in the below way:
 <img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment10/blob/master/Documentation/results%202.png">
 
