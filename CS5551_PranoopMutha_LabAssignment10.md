@@ -19,8 +19,7 @@ I have used the Google Knowledge Services Rest Application in this assignment.
 
 Google Knowledge Services API: 
 I have used Google's Knowledge Graph Search API in this assignment. This API is used to display list of all the entities as matched and specified in the search key by the user. 
-Reference: https://developers.google.com/knowledge-graph/
-
+<p> Reference: https://developers.google.com/knowledge-graph </p>
 
 ## `Web Application:`
 `Web Application for Home Page:`
