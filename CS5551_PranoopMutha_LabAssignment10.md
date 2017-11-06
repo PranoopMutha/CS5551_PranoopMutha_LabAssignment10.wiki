@@ -96,11 +96,12 @@ Once, we have successful deployment to heroku, we open heroku.com and sign in an
 **Output after deployment:**
 <img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment10/blob/master/Documentation/heroku%20app%20deployed.PNG">
 
-Heroku Link: (https://salty-dawn-24706.herokuapp.com/)
+Heroku Link: https://salty-dawn-24706.herokuapp.com/
 
-Android Wear Source Code Link:(https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment10/tree/master/Source/Lab10AndroidWear)
+Android Wear Source Code Link: https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment10/tree/master/Source/Lab10AndroidWear
 
-Heroku Deployment Source Code Link: (https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment10/tree/master/Source/Heroku_Deployment)
+Heroku Deployment Source Code Link: https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment10/tree/master/Source/Heroku_Deployment
+
 
 
 
