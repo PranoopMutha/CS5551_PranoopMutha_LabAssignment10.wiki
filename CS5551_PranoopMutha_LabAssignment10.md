@@ -82,9 +82,11 @@ We follow some steps for deploying the NodeJS Application to Heroku. The steps a
 * git push <personal app link of heroku> master
 
 Below are the screen shots for the same!!!
-<img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment10/blob/master/Documentation/Weather%20Map%20API%202.png">
+<img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment10/blob/master/Documentation/deployment%201.png">
 
-<img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment10/blob/master/Documentation/Weather%20Map%20API%202.png">
+<img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment10/blob/master/Documentation/deployment%202.png">
+
+<img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment10/blob/master/Documentation/deployment%203.png">
 
 
 
