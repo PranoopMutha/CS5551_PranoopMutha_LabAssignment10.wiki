@@ -65,6 +65,31 @@ Open Weather Map API:
 ## `Code Snippet:`
 <img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment10/blob/master/Documentation/Weather%20Map%20API%202.png">
 
+## `Deployment to Heroku:`
+
+***
+
+We follow some steps for deploying the NodeJS Application to Heroku. The steps are:
+
+1. We need to make sure that we have the package.json file
+1. We also need to make sure that we specify the server to start the application in the Procfile
+1. Now we go the following steps:
+* git init
+* git add .
+* heroku login
+* heroku commit -m "Initting"
+* heroku create
+* git push <personal app link of heroku> master
+
+Below are the screen shots for the same!!!
+<img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment10/blob/master/Documentation/Weather%20Map%20API%202.png">
+
+<img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment10/blob/master/Documentation/Weather%20Map%20API%202.png">
+
+
+
+
+
 
 
 
