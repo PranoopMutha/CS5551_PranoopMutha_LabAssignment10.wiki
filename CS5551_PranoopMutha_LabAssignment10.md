@@ -33,6 +33,9 @@ This page is generally a knowledge graph search page for the user to enter the t
 For the first example, I have entered Mahesh Babu, one of the celebrities in movie industry in India. It displays the results as his wife name and as actor. So it gives the results in the below way:
 <img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment10/blob/master/Documentation/results%201.png">
 
+For the second example, I have entered , one of the celebrities in movie industry in India. It displays the results as his wife name and as actor. So it gives the results in the below way:
+<img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment10/blob/master/Documentation/results%202.png">
+
 ## `Web Application:`
 `Web Application for Home Page:`
 
