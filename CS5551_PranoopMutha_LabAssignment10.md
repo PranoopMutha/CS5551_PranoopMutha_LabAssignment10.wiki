@@ -56,6 +56,17 @@ For the second example, I have entered Mr. Donald Trump, the current president o
 Four Square Client Id and Client Secret:
 <img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment10/blob/master/Documentation/Four%20Square%20API.png">
 
+## `Code Snippet:`
+<img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment10/blob/master/Documentation/Four%20Square%20API%2.png">
+
+Open Weather Map API:
+<img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment10/blob/master/Documentation/Weather%20Map%20API.png">
+
+## `Code Snippet:`
+<img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment10/blob/master/Documentation/Weather%20Map%20API%202.png">
+
+
+
 
 
 
