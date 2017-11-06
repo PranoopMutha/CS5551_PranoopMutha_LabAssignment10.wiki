@@ -17,9 +17,17 @@ UMKC Student ID: 16245066
 
 I have used the Google Knowledge Services Rest Application in this assignment.
 
-Google Knowledge Services API: 
-I have used Google's Knowledge Graph Search API in this assignment. This API is used to display list of all the entities as matched and specified in the search key by the user. 
-<p> Reference: https://developers.google.com/knowledge-graph </p>
+**Google Knowledge Services API:** 
+<p>I have used Google's Knowledge Graph Search API in this assignment. This API is used to display list of all the entities as matched and specified in the search key by the user. </p>
+
+[Click here for knowing more about and creating API Key in Google Developers](https://developers.google.com/knowledge-graph)
+
+***
+
+Android Wear Application:
+This page is generally a knowledge graph search page for the user to enter the text we wants to search and the results,once he clicks on the 'GKS SEARCH' button. This uses Google's Knowledge Graph Search API to display list of all entities matched with the parameter specified in the search parameter by the user.
+
+For the first example, I have entered Mahesh Babu, one of the celebrities in movie industry in India. So it gives 
 
 ## `Web Application:`
 `Web Application for Home Page:`
