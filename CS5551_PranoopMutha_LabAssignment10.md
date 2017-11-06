@@ -94,7 +94,7 @@ Once, we have successful deployment to heroku, we open heroku.com and sign in an
 <img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment10/blob/master/Documentation/Heroku%20App.png">
 
 **Output after deployment:**
-<img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment10/blob/master/Documentation/heroku%20app%20deployed.png">
+<img src="https://github.com/PranoopMutha/CS5551_PranoopMutha_LabAssignment10/blob/master/Documentation/heroku%20app%20deployed.PNG">
 
 Heroku Link: (https://salty-dawn-24706.herokuapp.com/)
 
