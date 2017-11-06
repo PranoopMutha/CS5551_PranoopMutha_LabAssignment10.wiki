@@ -15,6 +15,8 @@ UMKC Student ID: 16245066
 
 2. Create a NodeJS mash up application and deploy on any of the available public cloud platforms like Heroku, AWS, Google Cloud Platform Microsoft Azure also share the link in the wiki page.
 
+## **Smart Watch Emulator**
+
 I have used the Google Knowledge Services Rest Application in this assignment.
 
 **Google Knowledge Services API:** 
